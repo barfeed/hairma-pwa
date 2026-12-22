@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#112A20"/>
+  <circle cx="256" cy="256" r="158" fill="none" stroke="#C5A059" stroke-width="6" opacity="0.55"/>
+  <path d="M256 346 C312 300 342 248 342 192 C342 154 304 126 256 126 C208 126 170 154 170 192 C170 248 200 300 256 346 Z" fill="none" stroke="#E7CFA0" stroke-width="14" stroke-linejoin="round"/>
+  <path d="M256 180 V308 M256 226 L292 202 M256 256 L220 232" fill="none" stroke="#C5A059" stroke-width="12" stroke-linecap="round"/>
+  <text x="256" y="394" text-anchor="middle" fill="#E7CFA0" font-size="36" font-weight="700" letter-spacing="6" font-family="Georgia, serif">HAIRMA</text>
+</svg>
