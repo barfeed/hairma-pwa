@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#112A20" />
+  <title>HAIRMA | وضع عدم الاتصال</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: linear-gradient(160deg, #112A20 0%, #0A1B14 100%);
+      color: #FCFBF7;
+      font-family: Tahoma, 'Segoe UI', sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      text-align: center;
+    }
+    .box {
+      max-width: 460px;
+      width: 100%;
+      background: rgba(252, 251, 247, 0.06);
+      border: 1px solid rgba(197, 160, 89, 0.5);
+      border-radius: 20px;
+      padding: 28px 20px;
+    }
+    .logo {
+      width: 68px;
+      height: 68px;
+      margin: 0 auto 14px;
+      border-radius: 50%;
+      border: 2px solid #C5A059;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #0A1B14;
+    }
+    h1 { color: #E7CFA0; margin: 0 0 8px; font-size: 1.5rem; }
+    p { color: #E7DEC9; font-size: 0.92rem; line-height: 1.7; margin: 0 0 14px; }
+    .notice {
+      background: rgba(197, 160, 89, 0.14);
+      border: 1px solid rgba(197, 160, 89, 0.45);
+      border-radius: 12px;
+      padding: 12px;
+      font-size: 0.85rem;
+      color: #FCFBF7;
+      margin-bottom: 18px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 11px 20px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      margin: 4px;
+    }
+    .btn-gold { background: #C5A059; color: #0A1B14; }
+    .btn-outline { background: transparent; color: #E7CFA0; border: 1px solid #C5A059; }
+  </style>
+</head>
+<body>
+  <main class="box">
+    <div class="logo" aria-hidden="true">
+      <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#D7B877" stroke-width="1.8">
+        <path d="M12 21c4.5-3.5 7-7.8 7-12.5C19 5.5 15.8 3 12 3S5 5.5 5 8.5C5 13.2 7.5 17.5 12 21z"/>
+        <path d="M12 8v9"/>
+      </svg>
+    </div>
+    <h1>HAIRMA</h1>
+    <p>لا يوجد اتصال بالإنترنت حالياً. يمكنك تصفح الواجهة الأساسية والصفحات العامة المخزنة مؤقتاً.</p>
+    <div class="notice">
+      <strong>تنبيه مهم:</strong> الأسعار الحالية، حالة المخزون، وإرسال الطلبات أو مزامنة البيانات تحتاج إلى اتصال حديث بالإنترنت للتحقق منها، ولا تُعرض معلومات قديمة على أنها محدثة.
+    </div>
+    <div>
+      <button class="btn btn-gold" onclick="window.location.reload()">إعادة المحاولة</button>
+      <a class="btn btn-outline" href="./index.html">فتح الواجهة الرئيسية</a>
+    </div>
+  </main>
+</body>
+</html>
