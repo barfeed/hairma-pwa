@@ -12,7 +12,7 @@
   <title>HAIRMA | منصة العناية الذكية بالشعر في اليمن</title>
 
   <link rel="manifest" href="./manifest.json" />
-  <link rel="icon" type="image/svg+xml" href="./icons/icon.svg" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
   <link rel="apple-touch-icon" id="ios-touch-icon" href="./icons/icon-192.png" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -91,7 +91,7 @@
     }
     .brand-lockup { display: flex; align-items: center; gap: 10px; cursor: pointer; }
     .brand-logo-img {
-      width: 40px; height: 40px; border-radius: 50%; object-fit: cover;
+      width: 68px; height: 46px; border-radius: 8px; object-fit: contain; padding: 2px;
       border: 1.5px solid var(--gold-500); background: var(--forest-950);
     }
     .brand-title { display: flex; flex-direction: column; line-height: 1.15; }
@@ -491,7 +491,7 @@
               images: []
             }
           ],
-```questions: [
+questions: [
             {
               id: 'q1', key: 'ageGender', order: 1, required: true, active: true, branchRule: 'always',
               text: '1. ما هي الفئة العمرية والجنس؟',
@@ -700,9 +700,8 @@
               ]
             }
           ],
-```
 
----
+
           recommendationRules: [
             { id: 'rec_shedding', condition: 'shedding', productId: 'rosmira_grow_serum', enabled: true, title: 'التساقط أو الترقق ← ROSMIRA GROW', note: 'المنتج الرئيسي لدعم البصيلات والحد من تساقط الشعر بتقنية النانو إيمولشن.' },
             { id: 'rec_breakage', condition: 'breakage', productId: 'rosemira_shampoo', enabled: true, title: 'التكسر وضعف ساق الشعرة ← شامبو روزميرا', note: 'خالٍ من السلفات لحماية الشعر من التكسر وتحسين ملمسه ودعم سيروم ROSMIRA GROW.' },
@@ -835,7 +834,7 @@
           ]
         };
       }
-```
+
 let db = DataProvider.loadLocal() || getDefaultDB();
       let session = {
         route: '/',
@@ -901,9 +900,7 @@ let db = DataProvider.loadLocal() || getDefaultDB();
           }`;
         }
         const iosIcon = document.getElementById('ios-touch-icon');
-        if (iosIcon && safeImgUrl(db.siteConfig.logoDataUrl)) {
-          iosIcon.href = db.siteConfig.logoDataUrl;
-        }
+        if (iosIcon) iosIcon.href = './icons/icon-192.png';
       }
 
       function initPWA() {
@@ -1286,16 +1283,13 @@ return `ملخص تقريرك الشخصي في HAIRMA:\n• فروة الرأس
 
       function renderCustomerHeader() {
         const sc = db.siteConfig;
-        const logoUrl = safeImgUrl(sc.logoDataUrl);
+        const logoUrl = './icons/hairma-logo.png';
         const cartCount = session.cart.reduce((sum, x) => sum + x.qty, 0);
         return `
           <header class="app-header">
             <div class="header-inner">
               <div class="brand-lockup" data-action="nav" data-route="/">
-                ${logoUrl
-                  ? `<img src="${esc(logoUrl)}" alt="HAIRMA" class="brand-logo-img" />`
-                  : `<img src="./icons/icon.svg" alt="HAIRMA" class="brand-logo-img" />`
-                }
+                <img src="${logoUrl}" alt="شعار HAIRMA الرسمي" class="brand-logo-img" />
                 <div class="brand-title">
                   <span class="brand-name-en">${esc(sc.brandNameEn)}</span>
                   <span class="brand-name-ar">${esc(sc.brandNameAr)}</span>
@@ -2016,9 +2010,9 @@ return `ملخص تقريرك الشخصي في HAIRMA:\n• فروة الرأس
             <h3 style="color:var(--forest-900);">رفع شعار HAIRMA وصور الواجهة من الهاتف</h3>
             <div class="grid-2">
               <div class="form-group">
-                <label class="form-label">رفع شعار HAIRMA الحقيقي (يستبدل الأيقونة المؤقتة)</label>
-                <input type="file" accept="image/*" class="form-control" data-action="upload-logo" />
-                ${safeImgUrl(sc.logoDataUrl) ? `<img src="${esc(sc.logoDataUrl)}" style="width:64px; height:64px; border-radius:50%; margin-top:8px; object-fit:cover; border:1px solid var(--gold-500);" />` : ''}
+                <label class="form-label">الشعار الرسمي المعتمد في التطبيق</label>
+                <img src="./icons/hairma-logo.png" alt="شعار HAIRMA الرسمي" style="width: min(100%, 320px); height: auto; margin-top:8px; object-fit:contain; border:1px solid var(--gold-500); border-radius:10px; background:#112A20;" />
+                <div class="muted">تم تثبيت الشعار الأصلي المرفق في واجهة التطبيق وأيقونات التثبيت.</div>
               </div>
               <div class="form-group">
                 <label class="form-label">رفع صورة خلفية الرئيسية (اختياري)</label>

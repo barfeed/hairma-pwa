@@ -26,17 +26,7 @@
       border-radius: 20px;
       padding: 28px 20px;
     }
-    .logo {
-      width: 68px;
-      height: 68px;
-      margin: 0 auto 14px;
-      border-radius: 50%;
-      border: 2px solid #C5A059;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      background: #0A1B14;
-    }
+    .logo { width: min(100%, 320px); height: auto; margin: 0 auto 14px; display: block; border: 1px solid #C5A059; border-radius: 12px; background: #0A1B14; }
     h1 { color: #E7CFA0; margin: 0 0 8px; font-size: 1.5rem; }
     p { color: #E7DEC9; font-size: 0.92rem; line-height: 1.7; margin: 0 0 14px; }
     .notice {
@@ -65,12 +55,7 @@
 </head>
 <body>
   <main class="box">
-    <div class="logo" aria-hidden="true">
-      <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#D7B877" stroke-width="1.8">
-        <path d="M12 21c4.5-3.5 7-7.8 7-12.5C19 5.5 15.8 3 12 3S5 5.5 5 8.5C5 13.2 7.5 17.5 12 21z"/>
-        <path d="M12 8v9"/>
-      </svg>
-    </div>
+    <img class="logo" src="./icons/hairma-logo.png" alt="شعار HAIRMA الرسمي" />
     <h1>HAIRMA</h1>
     <p>لا يوجد اتصال بالإنترنت حالياً. يمكنك تصفح الواجهة الأساسية والصفحات العامة المخزنة مؤقتاً.</p>
     <div class="notice">
